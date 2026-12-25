@@ -1,8 +1,8 @@
-# Coryn Session Replay Feedback & Issue Tracker
+# Retrec Session Replay Feedback & Issue Tracker
 
 Welcome! 👋
 
-This repository is the public feedback and issue tracker for **Coryn Session Replay**.
+This repository is the public feedback and issue tracker for **Retrec Session Replay**.
 
 It does **not** contain the library source code. Its purpose is to provide a central place for users of the library to:
 
@@ -67,7 +67,7 @@ Submitting an issue does not guarantee that a change will be implemented, but al
 
 ## Issue Tracker Scope
 
-This repository is intended only for feedback related to **Coryn Session Replay**.
+This repository is intended only for feedback related to **Retrec Session Replay**.
 
 Please avoid using it for:
 
@@ -78,6 +78,6 @@ Please avoid using it for:
 
 ## Thank You
 
-Thanks for using **Coryn Session Replay** and for taking the time to help improve it.
+Thanks for using **Retrec Session Replay** and for taking the time to help improve it.
 
 Clear bug reports, thoughtful feature requests, and feedback from real-world usage are extremely valuable.
